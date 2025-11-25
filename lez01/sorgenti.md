@@ -9,5 +9,5 @@ System.out.println("ciao, mi dispiace per coloro che non hanno il blovk num;( ")
 voglio scrivere in python:
 
 ```python
-print "faccio pena"
+print "Hello world"
 ```
